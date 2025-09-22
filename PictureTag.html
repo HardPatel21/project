@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Picture Tag</title>
+    <style>
+        body {
+            font-family: Tahoma;
+            color: teal;
+        }
+    </style>
+
+</head>
+
+<body>
+
+
+    <p>The <b>picture</b> tag in HTML is part of the responsive design toolkit and allows developers to define multiple
+        sources for an image, letting the browser decide which one to display based on factors such as screen size,
+        pixel density, or media queries. This enables more efficient delivery of images to different devices and
+        contexts, optimizing performance and improving the user experience.</p>
+
+    <h2>Components :</h2>
+    <ol>
+        <li>source: Defines the different image sources based on media queries or image formats.</li>
+        <ul>
+            <li>srcset: Specifies the image to be used. You can provide multiple image sources, and the browser will
+                pick the most
+                appropriate one based on the conditions.</li>
+            <li>media: A media query that sets conditions like screen width, height, resolution, or orientation to
+                determine which
+                image to display.</li>
+            <li>type: Specifies the MIME type of the image format (useful for serving different formats like WebP or
+                JPEG).</li>
+        </ul>
+
+        <li>img: This is the fallback image. If none of the
+            source elements match or the browser doesn’t support the picture tag, this image will be displayed. The alt
+            attribute is essential for accessibility.</li>
+    </ol>
+
+    <h2>SUMMARY :</h2>
+    <ul>
+        <li>picture: The container for multiple image sources.</li>
+        <li>source: Specifies different image sources with conditions (media queries, image types).</li>
+        <li>img:The fallback image if the picture or source elements don't match.</li>
+    </ul>
+
+    <h3>Example :</h3>
+
+    <img src="picture tag input.png" alt="" width="" height="">
+
+    <h3>Output :</h3>
+
+    <video src="./Recording 2024-09-29 185146.mp4" width="" height="" controls></video>
+
+
+</body>
+
+</html>

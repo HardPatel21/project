@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Map Tag</title>
+    <style>
+        body {
+            font-family: Tahoma;
+            color: teal;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>How It Works:</h2>
+    <ol>
+        <li>The (map) element defines the image map and gives it a name.</li>
+        <li>The (area) element defines the specific areas within the image that are clickable, using coordinates to
+            outline the
+            shape.</li>
+        <li>The (img) element uses the usemap attribute to reference the named map.</li>
+    </ol>
+
+    <h2>area:</h2>
+
+    <p>Defines the clickable areas in the image. Each area has attributes like:</p>
+    <h2>shape:</h2>
+    <ol>
+        <li>rect (rectangle)</li>
+        <li>circle</li>
+        <li>poly (polygon)</li>
+    </ol>
+    <h2>coords:</h2>
+    <p>Defines the coordinates for the shape. These depend on the shape value.</p>
+    <ul>
+        <li>For rect, you need four values: x1,y1,x2,y2 (top-left and bottom-right coordinates).</li>
+        <li>For circle, you need three values: x,y,r (center coordinates and radius).</li>
+        <li>For poly, you need a series of x,y pairs to define each vertex.</li>
+        <h3>href:</h3>
+        <p>The URL the user will be taken to when clicking on the area.</p>
+        <h3>alt:</h3>
+        <p>Alternative text that describes the area.</p>
+
+        <h3>Example :</h3>
+
+        <img src="Map Tag input.png" alt="" width="" height="">
+
+        <h3>Output :</h3>
+
+        <img src="Map Tag output.png" alt="" width="" height="">
+
+</body>
+
+</html>
